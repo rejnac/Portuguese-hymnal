@@ -1,2 +1,26 @@
-# Portuguese-hymnal
-Novo Hinário Adventista hymnal lyrics in Portuguese language
+# Novo Hinário Adventista
+
+The repository contains all the 610 Novo Hinário Adventista hymnal lyrics in Portuguese language also called Galician–Portuguese.
+
+Disclosure: The lyrics were prepared on VideoPsalm Church Presentation software (open-source), exported in its native (.vpc) format, and extracted as (.Json) file.
+
+Novo Hinário Adventista is part of several other SDA music lyrics under refinement in different languages. 
+
+# Mission
+Enhancing Adventist worship in local languages.
+
+
+# Compilation
+
+Compiled: https://github.com/rejnac/compiled-hymnal
+
+# VideoPsalm 
+Download VideoPsalm and follow these 3 steps to start projecting;
+ 
+1. Download the (.vpc) file from this repo
+2. Copy the downloaded (.vpc) file into your computer's VideoPsalm root folder (inside songbooks)
+3. Launch or restart VideoPsalm App for the changes to apply. Enjoy!!!
+ 
+You can as well submit corrections, donate or join our team for more updates.
+ 
+Prepared by sir enock and friends (https://rejnac.org). 
